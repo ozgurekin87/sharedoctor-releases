@@ -1,6 +1,6 @@
 {
-  "version": "5.12.5",
-  "sha256": "de4005fc605a26f522e58fed446f31b8a0ef44f5fe003e563bdfcc79cacf0898",
+  "version": "5.12.6",
+  "sha256": "f414b83392e8ed931805053c551ff3d327828a723627ca495f9fb0eb8412dc31",
   "file": "ShareDoctor.zip",
-  "notes": "One-click removal of a folder that no longer exists on the other PC."
+  "notes": "Ignores blank entries in the list of PCs, so no false 'cannot reach the shared folders' alarm on a fresh install."
 }
