@@ -1,6 +1,6 @@
 {
-  "version": "5.12.6",
-  "sha256": "f414b83392e8ed931805053c551ff3d327828a723627ca495f9fb0eb8412dc31",
+  "version": "5.12.8",
+  "sha256": "9cc074b47d5e1969855a9b635eb6a8b8bc4a25fae9fc1aea716c1f29990a31be",
   "file": "ShareDoctor.zip",
-  "notes": "Ignores blank entries in the list of PCs, so no false 'cannot reach the shared folders' alarm on a fresh install."
+  "notes": "Fixes the false red alarm from blank found-PC entries, and trusts the casino network so Excel stops blocking macros in files opened from other PCs."
 }
