@@ -1,6 +1,6 @@
 {
-  "version": "5.12.9",
-  "sha256": "c13651217a13ad1a1eed329309141b11ffca076b5cc94f42199ea6841ac6056d",
+  "version": "5.12.10",
+  "sha256": "c2da64f995b8eb7533e933ca4505807b138c0c2ec9d7b3e7057e8dd0dae3e4fb",
   "file": "ShareDoctor.zip",
-  "notes": "PCs you added by hand keep their folders; only folders Share Doctor found by itself are removed when that PC stops sharing them."
+  "notes": "Settings > This PC: new button shows the sharing password saved on this PC."
 }
