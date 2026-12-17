@@ -1,6 +1,6 @@
 {
-  "version": "5.12.10",
-  "sha256": "c2da64f995b8eb7533e933ca4505807b138c0c2ec9d7b3e7057e8dd0dae3e4fb",
+  "version": "5.12.11",
+  "sha256": "4da919fc3e4bf2dfbd440e03ee46a30d9d0592444a2d17dbb54c502e688dc028",
   "file": "ShareDoctor.zip",
-  "notes": "Settings > This PC: new button shows the sharing password saved on this PC."
+  "notes": "Get the folders now explains login problems in plain words (wrong password, locked, cannot reach) and uses the saved password."
 }
