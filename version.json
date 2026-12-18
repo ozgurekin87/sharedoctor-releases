@@ -1,6 +1,6 @@
 {
-  "version": "5.12.11",
-  "sha256": "4da919fc3e4bf2dfbd440e03ee46a30d9d0592444a2d17dbb54c502e688dc028",
+  "version": "5.12.12",
+  "sha256": "fc50d93fa7a95b8934459b414fe2aad5eb8e4a3ad86957782949c8a6fb1cc96c",
   "file": "ShareDoctor.zip",
-  "notes": "Get the folders now explains login problems in plain words (wrong password, locked, cannot reach) and uses the saved password."
+  "notes": "Checks that the sharing login really works on each PC, adds a Reset login fix, and explains error 64 (connection dropped) in plain words."
 }
