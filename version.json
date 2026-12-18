@@ -1,6 +1,6 @@
 {
-  "version": "5.12.12",
-  "sha256": "fc50d93fa7a95b8934459b414fe2aad5eb8e4a3ad86957782949c8a6fb1cc96c",
+  "version": "5.12.14",
+  "sha256": "8ac9bb32959c23d567db4e7d93035585cbcaf28d82ab2f4d2bb2290fe4da93fd",
   "file": "ShareDoctor.zip",
-  "notes": "Checks that the sharing login really works on each PC, adds a Reset login fix, and explains error 64 (connection dropped) in plain words."
+  "notes": "Login check now shows Windows' exact message; new desktop shortcuts get the folder icon."
 }
