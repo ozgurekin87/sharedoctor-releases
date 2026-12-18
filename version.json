@@ -1,6 +1,6 @@
 {
-  "version": "5.12.14",
-  "sha256": "8ac9bb32959c23d567db4e7d93035585cbcaf28d82ab2f4d2bb2290fe4da93fd",
+  "version": "5.12.15",
+  "sha256": "76939dfc9e8d1375cc2d7bc90e2495f35d2b22745e912e67ce74f8712313ca9d",
   "file": "ShareDoctor.zip",
-  "notes": "Login check now shows Windows' exact message; new desktop shortcuts get the folder icon."
+  "notes": "Login check now captures Windows' real reply and exit code reliably."
 }
